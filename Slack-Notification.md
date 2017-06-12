@@ -1,0 +1,1 @@
+This is to enable slack notifications from Github so that commits, comments, pull requests etc are sent to a specified channel. The slack admin will have to start [here](https://slack.com/apps/A0F7YS2SX-github).
