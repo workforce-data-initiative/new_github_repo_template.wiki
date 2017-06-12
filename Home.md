@@ -7,3 +7,4 @@ Repositories in WorkForce Data Initiative have the following by default:
 - Integration with Circle CI
 - Integration with Pivotal Tracker
 - Integration with Coveralls
+- Badges
